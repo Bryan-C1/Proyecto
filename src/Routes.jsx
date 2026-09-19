@@ -20,6 +20,7 @@ import Compras from "./features/admin/compras/pages/ComprasPage";
 import Ganancias from "./features/admin/ganancias/pages/GananciasPage";
 import RolesPage from "./features/admin/Roles/Pages/RolesPage";
 import UsuariosPage from "./features/admin/Usuarios/Pages/UsuariosPage";
+import NotificacionesPage from "./features/admin/notifications/pages/NotificacionesPage";
 
 export default function AppRoutes() {
   return (
@@ -45,6 +46,7 @@ export default function AppRoutes() {
           <Route path="/ganancias" element={<Ganancias />} />
           <Route path="/roles" element={<RolesPage />} />
           <Route path="/usuarios" element={<UsuariosPage />} />
+          <Route path="/notificaciones" element={<NotificacionesPage />} />
         </Route>
 
         <Route path="*" element={<Navigate to="/" replace />} />

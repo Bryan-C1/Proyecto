@@ -12,6 +12,7 @@ import { SubmitButton } from "../components/SubmitButton";
 import { Checkbox } from "../components/Checkbox";
 import { useForm } from "../hooks/useForm";
 import { onlyLetters, onlyPhone } from "../../../shared/utils/inputValidation";
+import { CURRENT_USER_STORAGE_KEY } from "../../../shared/utils/currentUser";
 
 export default function Registro() {
   const navigate = useNavigate();
@@ -34,6 +35,15 @@ export default function Registro() {
       alert("Debes aceptar los términos y condiciones");
       return;
     }
+    localStorage.setItem(
+      CURRENT_USER_STORAGE_KEY,
+      JSON.stringify({
+        name: values.nombreCompleto,
+        email: values.email,
+        phone: values.telefono,
+        password: values.password,
+      }),
+    );
     navigate("/dashboard");
   };
 

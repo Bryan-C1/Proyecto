@@ -54,11 +54,11 @@ export function SearchableSelect({
         type="button"
         disabled={disabled}
         onClick={() => setOpen((current) => !current)}
-        className={`${className} flex w-full items-center justify-between gap-2 text-left dark:text-[#111111] disabled:cursor-not-allowed disabled:opacity-50`}
+        className={`${className} flex w-full items-center justify-between gap-2 text-left text-foreground disabled:cursor-not-allowed disabled:opacity-50`}
         aria-haspopup="listbox"
         aria-expanded={open}
       >
-        <span className={selected ? "truncate" : "truncate text-muted-foreground"}>
+        <span className={selected ? "truncate text-foreground" : "truncate text-foreground/80"}>
           {selected?.label || placeholder}
         </span>
         <ChevronDown className="h-4 w-4 shrink-0 opacity-60" />

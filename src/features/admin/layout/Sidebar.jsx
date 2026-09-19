@@ -11,7 +11,6 @@ import {
   UserCog,
   Truck,
   DollarSign,
-  Settings,
   ChevronLeft,
   ChevronRight,
   ShieldCheck,
@@ -29,14 +28,6 @@ const navigationGroups = [
     icon: LayoutDashboard,
     items: [
       { name: "Dashboard", path: "/dashboard", icon: LayoutDashboard },
-    ],
-  },
-  {
-    label: "Configuración",
-    icon: Settings,
-    items: [
-      { name: "Roles", path: "/roles", icon: ShieldCheck },
-      { name: "Usuarios", path: "/usuarios", icon: UserCircle },
     ],
   },
   {
@@ -62,6 +53,7 @@ const navigationGroups = [
     icon: Package,
     items: [
       { name: "Repuestos", path: "/repuestos", icon: Package },
+      { name: "Compras", path: "/compras", icon: ShoppingCart },
       { name: "Proveedores", path: "/proveedores", icon: Truck },
     ],
   },
@@ -70,7 +62,14 @@ const navigationGroups = [
     icon: DollarSign,
     items: [
       { name: "Ventas", path: "/ventas", icon: DollarSign },
-      { name: "Compras", path: "/compras", icon: ShoppingCart },
+    ],
+  },
+  {
+    label: "Administración",
+    icon: ShieldCheck,
+    items: [
+      { name: "Roles", path: "/roles", icon: ShieldCheck },
+      { name: "Usuarios", path: "/usuarios", icon: UserCircle },
     ],
   },
 ];

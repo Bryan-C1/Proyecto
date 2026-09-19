@@ -18,7 +18,7 @@ export default function Login() {
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    localStorage.setItem(CURRENT_USER_STORAGE_KEY, JSON.stringify({ email: values.email }));
+    localStorage.setItem(CURRENT_USER_STORAGE_KEY, JSON.stringify({ email: values.email, password: values.password }));
     navigate("/dashboard");
   };
 

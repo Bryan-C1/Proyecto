@@ -1,6 +1,6 @@
 // src/features/Auth/pages/RecuperarPassword.jsx
 import { useState } from "react";
-import { Link } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import { Mail, ArrowLeft } from "lucide-react";
 import { AuthLayout } from "../components/AuthLayout";
 import { AuthHeading } from "../components/AuthHeading";
@@ -9,7 +9,8 @@ import { TextField } from "../components/TextField";
 import { SubmitButton } from "../components/SubmitButton";
 
 export default function RecuperarPassword() {
-  const [email, setEmail] = useState("");
+  const location = useLocation();
+  const [email, setEmail] = useState(location.state?.email || "");
   const [emailSent, setEmailSent] = useState(false);
 
   const handleSubmit = (e) => {
